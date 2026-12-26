@@ -1,0 +1,24 @@
+{
+  "v": 1,
+  "enabled": true,
+  "everyDays": 1,
+  "afterVerdicts": 2,
+  "closeAfter": 5,
+  "ios": {
+    "enabled": true
+  },
+  "android": {
+    "enabled": false
+  },
+  "items": [
+    {
+      "id": "goblin_1",
+      "html": "https://dden37968-coder.github.io/goblincatcher-site/house-ads/goblin-569cba03.html",
+      "sha256": "569cba0340ef8745025531890dab70e1bc8a6b503b3181971b0385c8fe7410d3",
+      "bytes": 1952279,
+      "store": "https://apps.apple.com/app/apple-store/id6846593176?pt=129408134&ct=detective_own&mt=8",
+      "weight": 1,
+      "until": "2027-12-31"
+    }
+  ]
+}
